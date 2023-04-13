@@ -1,3 +1,1 @@
-
-
-<iframe width="100%" height="480px" src="https://sketchfab.com/models/0286bfabb19f4605af2c089d83eec5dd/embed" frameborder="0" allowvr allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+<iframe src="https://sketchfab.com/models/0286bfabb19f4605af2c089d83eec5dd/embed" width="640" height="480" frameborder="0" allow="autoplay; fullscreen; vr" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
